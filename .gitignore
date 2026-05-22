@@ -1,0 +1,16 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+appsettings.Development.json
+
+# Angular
+node_modules/
+dist/
+.angular/
+
+# Secrets / env
+*.env
+.env
